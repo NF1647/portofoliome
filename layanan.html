@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Layanan OneClick Studio — Branding, Web Development, UI/UX, Social Media, Print." />
+  <title>Layanan — Naufal Firdaus</title>
+  <link rel="icon" href="assets/logo-oneclick.png" type="image/png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-layanan">
+
+  <div class="interactive-bg" aria-hidden="true">
+    <canvas id="bgCanvas"></canvas>
+    <div class="bg-grain"></div>
+  </div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a href="index.html#about" class="logo nav-about anim-header" data-transition>About Me</a>
+    <nav class="nav">
+      <a href="portfolio.html" class="anim-header" style="--i:1" data-transition>Portofolio</a>
+      <a href="layanan.html" class="anim-header is-current" style="--i:2">Layanan</a>
+      <a href="index.html#contact" class="anim-header" style="--i:3" data-transition>Kontak</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="portfolio-page-hero">
+      <span class="label anim-in" style="--d:0">Layanan</span>
+      <h1 class="anim-in" style="--d:1">Yang saya kerjakan</h1>
+      <p class="portfolio-page-desc anim-in" style="--d:2">
+        Solusi kreatif lengkap — dari branding dan desain bisnis, hingga
+        website dan materi digital untuk brand kamu.
+      </p>
+    </section>
+
+    <section class="work work-page">
+      <div class="work-grid">
+        <article class="work-card">
+          <span class="work-num">01</span>
+          <h3>Branding</h3>
+          <p>Logo, identitas visual, dan panduan brand untuk bisnis yang ingin tampil konsisten dan profesional.</p>
+        </article>
+        <article class="work-card">
+          <span class="work-num">02</span>
+          <h3>Social Media</h3>
+          <p>Desain feed, carousel, story, dan materi promosi digital yang rapi, modern, dan on-brand.</p>
+        </article>
+        <article class="work-card">
+          <span class="work-num">03</span>
+          <h3>Print &amp; Event</h3>
+          <p>Banner, flyer, sertifikat, dan materi cetak siap pakai untuk acara atau kampanye.</p>
+        </article>
+        <article class="work-card">
+          <span class="work-num">04</span>
+          <h3>Web Development</h3>
+          <p>Website portofolio, landing page, dan situs bisnis yang responsif, cepat, dan modern.</p>
+        </article>
+        <article class="work-card">
+          <span class="work-num">05</span>
+          <h3>Designer Bisnis</h3>
+          <p>Visual untuk UMKM &amp; brand — proposal, pitch deck, menu, price list, dan materi operasional.</p>
+        </article>
+        <article class="work-card">
+          <span class="work-num">06</span>
+          <h3>UI/UX Design</h3>
+          <p>Desain antarmuka aplikasi dan website yang intuitif, rapi, dan nyaman dipakai pengguna.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="skills skills-page">
+      <div class="section-head">
+        <span class="label">Tools</span>
+        <h2>Keahlian</h2>
+      </div>
+      <ul class="skill-list">
+        <li>Photoshop</li>
+        <li>Illustrator</li>
+        <li>Figma</li>
+        <li>HTML &amp; CSS</li>
+        <li>JavaScript</li>
+        <li>Canva</li>
+        <li>CorelDRAW</li>
+      </ul>
+    </section>
+
+    <div class="portfolio-page-bottom fade">
+      <a href="index.html" class="back-link" data-transition>
+        <span class="back-link-icon" aria-hidden="true">←</span>
+        Kembali ke Beranda
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <img src="assets/logo-oneclick.png" alt="OneClick Design" class="footer-logo" />
+      <span>© 2026 Naufal Firdaus</span>
+    </div>
+    <span>OneClick Design</span>
+  </footer>
+
+  <script src="background.js"></script>
+  <script src="transition.js"></script>
+  <script src="layanan.js"></script>
+</body>
+</html>

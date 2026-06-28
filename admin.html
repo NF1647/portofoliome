@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Admin — OneClick Studio</title>
+  <link rel="icon" href="assets/logo-oneclick.png" type="image/png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-admin">
+
+  <div class="interactive-bg" aria-hidden="true">
+    <canvas id="bgCanvas"></canvas>
+    <div class="bg-grain"></div>
+  </div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <section class="admin-setup is-hidden" id="adminSetup">
+    <div class="admin-gate">
+      <div class="chat-panel chat-panel--narrow">
+        <span class="label">Setup</span>
+        <h2>Admin belum aktif</h2>
+        <p class="chat-panel-desc">
+          Isi kredensial Supabase di <code>js/chat-config.js</code>
+          dan jalankan <code>supabase/schema.sql</code>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="admin-login" id="adminLogin">
+    <div class="admin-gate">
+      <div class="chat-panel chat-panel--narrow">
+        <img src="assets/logo-oneclick.png" alt="OneClick Studio" class="admin-gate-logo" />
+        <span class="label">Admin</span>
+        <h2>Masuk panel chat</h2>
+        <p class="chat-panel-desc">Balas pesan pelanggan dari website.</p>
+        <form id="loginForm" class="chat-form">
+          <label>
+            <span>PIN Admin</span>
+            <input type="password" name="pin" required placeholder="PIN admin" autocomplete="current-password" />
+          </label>
+          <button type="submit" class="btn">Masuk</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <div class="admin-panel is-hidden" id="adminPanel">
+    <header class="admin-topbar">
+      <div class="admin-topbar-brand">
+        <img src="assets/logo-oneclick.png" alt="" />
+        <strong>OneClick Admin</strong>
+      </div>
+      <button type="button" class="admin-logout" id="adminLogout">Keluar</button>
+    </header>
+
+    <div class="admin-layout">
+      <aside class="admin-sidebar">
+        <div class="admin-sidebar-label">Percakapan</div>
+        <div class="admin-convo-list" id="conversationList"></div>
+      </aside>
+
+      <section class="admin-chat">
+        <div class="admin-chat-empty" id="adminChatEmpty">
+          <p>Pilih percakapan untuk mulai membalas.</p>
+        </div>
+
+        <div class="admin-chat-active is-hidden" id="adminChatActive">
+          <header class="admin-chat-head">
+            <button type="button" class="admin-back-list" id="adminBackList" aria-label="Daftar chat">←</button>
+            <div>
+              <strong id="adminChatTitle">Pelanggan</strong>
+              <span id="adminChatMeta"></span>
+            </div>
+          </header>
+          <div class="admin-messages chat-messages" id="adminMessages"></div>
+          <footer class="chat-composer admin-composer">
+            <form id="adminSendForm" class="chat-composer-inner">
+              <input
+                type="text"
+                id="adminMessageInput"
+                placeholder="Balas pelanggan..."
+                autocomplete="off"
+                maxlength="2000"
+              />
+              <button type="submit" class="btn btn-send">Kirim</button>
+            </form>
+          </footer>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/chat-config.js"></script>
+  <script src="js/chat-client.js"></script>
+  <script src="background.js"></script>
+  <script src="js/admin-chat.js"></script>
+</body>
+</html>

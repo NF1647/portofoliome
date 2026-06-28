@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mulai proyek dengan OneClick Studio — chat via WhatsApp." />
+  <title>Mulai Proyek — Naufal Firdaus</title>
+  <link rel="icon" href="assets/logo-oneclick.png" type="image/png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-chat">
+
+  <div class="interactive-bg" aria-hidden="true">
+    <canvas id="bgCanvas"></canvas>
+    <div class="bg-grain"></div>
+  </div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a href="index.html#about" class="logo nav-about anim-header" data-transition>About Me</a>
+    <nav class="nav">
+      <a href="portfolio.html" class="anim-header" style="--i:1" data-transition>Portofolio</a>
+      <a href="layanan.html" class="anim-header" style="--i:2" data-transition>Layanan</a>
+      <a href="index.html#contact" class="anim-header" style="--i:3" data-transition>Kontak</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="portfolio-page-hero">
+      <span class="label anim-in" style="--d:0">Proyek</span>
+      <h1 class="anim-in" style="--d:1">Mulai kolaborasi</h1>
+      <p class="portfolio-page-desc anim-in" style="--d:2">
+        Isi form singkat, lalu lanjut chat langsung ke WhatsApp OneClick Studio.
+      </p>
+    </section>
+
+    <section class="chat-page">
+      <div class="chat-panel chat-panel--narrow">
+        <form id="waForm" class="chat-form">
+          <label>
+            <span>Nama</span>
+            <input type="text" name="name" required placeholder="Nama kamu" autocomplete="name" />
+          </label>
+          <label>
+            <span>WhatsApp / Telepon</span>
+            <input type="tel" name="phone" placeholder="08xx xxxx xxxx" autocomplete="tel" />
+          </label>
+          <label>
+            <span>Kebutuhan proyek</span>
+            <textarea name="note" rows="3" placeholder="Logo, feed IG, website, dll." required></textarea>
+          </label>
+          <button type="submit" class="btn btn-wa">Lanjut ke WhatsApp</button>
+          <p class="chat-form-hint">Kamu akan diarahkan ke aplikasi WhatsApp.</p>
+        </form>
+        <a href="index.html" class="chat-back-inline" data-transition>← Kembali</a>
+        <a href="#" class="chat-wa-direct" id="waDirect">Langsung chat tanpa isi form →</a>
+      </div>
+    </section>
+
+    <div class="portfolio-page-bottom">
+      <a href="index.html" class="back-link" data-transition>
+        <span class="back-link-icon" aria-hidden="true">←</span>
+        Kembali ke Beranda
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <img src="assets/logo-oneclick.png" alt="OneClick Design" class="footer-logo" />
+      <span>© 2026 Naufal Firdaus</span>
+    </div>
+    <span>OneClick Design</span>
+  </footer>
+
+  <script src="js/chat-config.js"></script>
+  <script src="background.js"></script>
+  <script src="transition.js"></script>
+  <script src="js/chat.js"></script>
+</body>
+</html>

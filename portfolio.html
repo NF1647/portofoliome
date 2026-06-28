@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portofolio Naufal Firdaus — OneClick Design." />
+  <title>Portofolio — Naufal Firdaus</title>
+  <link rel="icon" href="assets/logo-oneclick.png" type="image/png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-portfolio">
+
+  <div class="interactive-bg" aria-hidden="true">
+    <canvas id="bgCanvas"></canvas>
+    <div class="bg-grain"></div>
+  </div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a href="index.html#about" class="logo nav-about anim-header" data-transition>About Me</a>
+    <nav class="nav">
+      <a href="portfolio.html" class="anim-header" style="--i:1" data-transition>Portofolio</a>
+      <a href="layanan.html" class="anim-header" style="--i:2" data-transition>Layanan</a>
+      <a href="index.html#contact" class="anim-header" style="--i:3" data-transition>Kontak</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="portfolio-page-hero">
+      <span class="label anim-in" style="--d:0">Portofolio</span>
+      <h1 class="anim-in" style="--d:1">Karya terpilih</h1>
+      <p class="portfolio-page-desc anim-in" style="--d:2">
+        Koleksi desain branding, digital, dan print dari OneClick Studio.
+        Klik karya untuk melihat detail.
+      </p>
+    </section>
+
+    <section class="portfolio portfolio-page">
+      <div class="portfolio-grid" id="portfolioGrid">
+        <article class="portfolio-item" data-id="1">
+          <div class="portfolio-preview">
+            <div class="portfolio-thumb thumb-1"></div>
+            <div class="portfolio-info">
+              <span class="portfolio-cat">Branding</span>
+              <h3>Logo &amp; Identitas Brand</h3>
+            </div>
+          </div>
+          <div class="portfolio-expanded">
+            <div class="portfolio-expanded-media">
+              <div class="portfolio-thumb thumb-1"></div>
+            </div>
+            <div class="portfolio-expanded-body">
+              <button type="button" class="portfolio-close" aria-label="Tutup">×</button>
+              <span class="portfolio-cat">Branding</span>
+              <h3>Logo &amp; Identitas Brand</h3>
+              <p class="portfolio-desc">
+                Pembuatan logo dan sistem identitas visual lengkap untuk UMKM F&amp;B.
+                Meliputi logo utama, variasi warna, tipografi, dan panduan penggunaan brand.
+              </p>
+              <div class="portfolio-meta">
+                <div class="meta-row"><span class="meta-label">Klien</span><span class="meta-value">UMKM F&amp;B</span></div>
+                <div class="meta-row"><span class="meta-label">Tahun</span><span class="meta-value">2025</span></div>
+                <div class="meta-row"><span class="meta-label">Tools</span><span class="meta-value">Illustrator, Photoshop</span></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio-item" data-id="2">
+          <div class="portfolio-preview">
+            <div class="portfolio-thumb thumb-2"></div>
+            <div class="portfolio-info">
+              <span class="portfolio-cat">Social Media</span>
+              <h3>Feed Instagram</h3>
+            </div>
+          </div>
+          <div class="portfolio-expanded">
+            <div class="portfolio-expanded-media">
+              <div class="portfolio-thumb thumb-2"></div>
+            </div>
+            <div class="portfolio-expanded-body">
+              <button type="button" class="portfolio-close" aria-label="Tutup">×</button>
+              <span class="portfolio-cat">Social Media</span>
+              <h3>Feed Instagram</h3>
+              <p class="portfolio-desc">
+                Desain feed Instagram dengan gaya minimalis dan palet warna yang selaras
+                dengan brand. Termasuk template postingan dan carousel.
+              </p>
+              <div class="portfolio-meta">
+                <div class="meta-row"><span class="meta-label">Klien</span><span class="meta-value">Brand Fashion Lokal</span></div>
+                <div class="meta-row"><span class="meta-label">Tahun</span><span class="meta-value">2025</span></div>
+                <div class="meta-row"><span class="meta-label">Tools</span><span class="meta-value">Photoshop, Canva</span></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio-item" data-id="3">
+          <div class="portfolio-preview">
+            <div class="portfolio-thumb thumb-3"></div>
+            <div class="portfolio-info">
+              <span class="portfolio-cat">Print</span>
+              <h3>Banner Event</h3>
+            </div>
+          </div>
+          <div class="portfolio-expanded">
+            <div class="portfolio-expanded-media">
+              <div class="portfolio-thumb thumb-3"></div>
+            </div>
+            <div class="portfolio-expanded-body">
+              <button type="button" class="portfolio-close" aria-label="Tutup">×</button>
+              <span class="portfolio-cat">Print</span>
+              <h3>Banner Event</h3>
+              <p class="portfolio-desc">
+                Desain banner dan backdrop untuk acara komunitas dengan ukuran besar,
+                hierarki visual yang jelas dan siap cetak.
+              </p>
+              <div class="portfolio-meta">
+                <div class="meta-row"><span class="meta-label">Klien</span><span class="meta-value">Komunitas Lokal</span></div>
+                <div class="meta-row"><span class="meta-label">Tahun</span><span class="meta-value">2024</span></div>
+                <div class="meta-row"><span class="meta-label">Tools</span><span class="meta-value">CorelDRAW, Photoshop</span></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio-item" data-id="4">
+          <div class="portfolio-preview">
+            <div class="portfolio-thumb thumb-4"></div>
+            <div class="portfolio-info">
+              <span class="portfolio-cat">Branding</span>
+              <h3>Kartu Nama &amp; Stationery</h3>
+            </div>
+          </div>
+          <div class="portfolio-expanded">
+            <div class="portfolio-expanded-media">
+              <div class="portfolio-thumb thumb-4"></div>
+            </div>
+            <div class="portfolio-expanded-body">
+              <button type="button" class="portfolio-close" aria-label="Tutup">×</button>
+              <span class="portfolio-cat">Branding</span>
+              <h3>Kartu Nama &amp; Stationery</h3>
+              <p class="portfolio-desc">
+                Paket stationery lengkap: kartu nama, kop surat, amplop, dan stamp.
+                Desain profesional siap cetak.
+              </p>
+              <div class="portfolio-meta">
+                <div class="meta-row"><span class="meta-label">Klien</span><span class="meta-value">OneClick Studio Client</span></div>
+                <div class="meta-row"><span class="meta-label">Tahun</span><span class="meta-value">2025</span></div>
+                <div class="meta-row"><span class="meta-label">Tools</span><span class="meta-value">Illustrator, InDesign</span></div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="portfolio-page-bottom fade">
+      <a href="index.html" class="back-link" data-transition>
+        <span class="back-link-icon" aria-hidden="true">←</span>
+        Kembali ke Beranda
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <img src="assets/logo-oneclick.png" alt="OneClick Design" class="footer-logo" />
+      <span>© 2026 Naufal Firdaus</span>
+    </div>
+    <span>OneClick Design</span>
+  </footer>
+
+  <script src="background.js"></script>
+  <script src="transition.js"></script>
+  <script src="portfolio.js"></script>
+</body>
+</html>
